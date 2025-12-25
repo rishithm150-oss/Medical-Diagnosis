@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model artifacts
+model/*.joblib
+model/*.pkl
+
+# Data files
+data/*.csv
+data/*.xlsx
+
+# Metrics
+*.json
+metrics.json
+model_metrics.txt
+*_metrics.txt
+
+# Visualizations
+*.png
+*.jpg
+
+# Logs
+*.log
